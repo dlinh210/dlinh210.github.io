@@ -88,17 +88,6 @@ nav a[aria-current] { background: var(--peach); color: var(--ink); }
 .cert { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px 56px; align-items: center; background: #ece6f3; }
 .cert .lead { margin: 18px 0 12px; }
 
-/* Tự kiểm thử */
-.self .cvhead p { margin-top: 10px; }
-table { width: 100%; border-collapse: collapse; }
-th, td { padding: 13px 14px 13px 0; text-align: left; vertical-align: top; border-bottom: 1px solid #d3cade; }
-thead th { border-bottom: 2px solid var(--ink); }
-td:first-child { font-weight: 600; }
-.pass, .fail { display: inline-block; padding: 1px 12px; border-radius: 4px; font-weight: 700; font-size: 15px; }
-.pass { background: var(--ink); color: var(--white); }
-.fail { background: var(--coral); color: var(--white); }
-#sum { margin-top: 20px; font-weight: 600; }
-
 /* Liên hệ */
 .contact { background: var(--lilac); }
 .cards { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 4fr) minmax(0, 3fr); gap: 16px; margin-top: 32px; }
@@ -130,10 +119,6 @@ footer.band { display: flex; flex-wrap: wrap; justify-content: space-between; ga
   .jobs li, .row dl div { grid-template-columns: minmax(0, 1fr); }
   .jobs time { text-align: left; }
   .cards > * { gap: 14px; }
-  thead { display: none; }
-  tr { display: grid; padding: 12px 0; border-bottom: 1px solid #d3cade; }
-  td { border: 0; padding: 2px 0; }
-  td[data-l]:not(:first-child)::before { content: attr(data-l) ": "; font-weight: 600; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-@media print { .top, .self, .btn { display: none; } }
+@media print { .top, .btn { display: none; } }
